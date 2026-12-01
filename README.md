@@ -1,104 +1,76 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="GOTHAM DEV - Arkham Protocol" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24292f,100:555555&height=180&section=header&text=Hola,%20soy%20Roberto%20Medina&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20%7C%20Estudiante%20de%20Telem%C3%A1tica&descAlignY=58&descSize=18" alt="Hola, soy Roberto Medina - Desarrollador | Estudiante de Telemática">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=FFD400&center=true&vCenter=true&width=720&height=60&lines=Acceso+concedido...+Bienvenido+a+Arkham%3BDesarrollador+%7C+Estudiante+de+Telem%C3%A1tica%3BGotham+necesita+c%C3%B3digo+limpio" alt="Acceso concedido... Bienvenido a Arkham | Desarrollador | Estudiante de Telemática | Gotham necesita código limpio">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=808080&center=true&vCenter=true&width=720&height=60&lines=Desarrollador+%7C+Estudiante+de+Telem%C3%A1tica%3BApasionado+por+el+desarrollo+web%3BConstruyendo+soluciones+con+c%C3%B3digo+limpio" alt="Desarrollador | Estudiante de Telemática | Apasionado por el desarrollo web | Construyendo soluciones con código limpio">
 </p>
 
-<!-- EDITAR: NOMBRE -->
-<!-- EDITAR: ALIAS -->
-<!-- EDITAR: ESPECIALIDAD -->
-<!-- EDITAR: ESTADO -->
+<!-- EDITAR: presenta brevemente tu perfil, intereses y objetivos. -->
 
-## EXPEDIENTE
+## Sobre mí
 
-```text
-[ ARKHAM ASYLUM // REGISTRO DE INTERNO ]
-> NOMBRE           : [ Roberto Medina]
-> ALIAS            : Noroberrt3774
-> ESPECIALIDAD     : Desarrollo Web · Estudiante de Telemática (UdeC)
-> ESTADO           : ACTIVO — En entrenamiento
-> ÚLTIMA UBICACIÓN : Colima, México
-[ FIN DEL EXPEDIENTE ]
-```
+Soy Roberto Medina, estudiante de la Facultad de Telemática de la Universidad de Colima, con base en Colima, México. Me interesa el desarrollo web y las bases de datos, y disfruto construir proyectos prácticos para seguir aprendiendo.
 
-## ARSENAL / UTILITY BELT
+## Tecnologías
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML-1a1a1a?style=for-the-badge&logo=html5&logoColor=FFD400" alt="HTML">
-  <img src="https://img.shields.io/badge/CSS-1a1a1a?style=for-the-badge&logo=css&logoColor=FFD400" alt="CSS">
-  <img src="https://img.shields.io/badge/JavaScript-1a1a1a?style=for-the-badge&logo=javascript&logoColor=FFD400" alt="JavaScript">
-  <img src="https://img.shields.io/badge/PHP-1a1a1a?style=for-the-badge&logo=php&logoColor=FFD400" alt="PHP">
-  <img src="https://img.shields.io/badge/MySQL-1a1a1a?style=for-the-badge&logo=mysql&logoColor=FFD400" alt="MySQL">
-  <img src="https://img.shields.io/badge/Python-1a1a1a?style=for-the-badge&logo=python&logoColor=FFD400" alt="Python">
-  <img src="https://img.shields.io/badge/Git-1a1a1a?style=for-the-badge&logo=git&logoColor=FFD400" alt="Git">
-  <img src="https://img.shields.io/badge/XAMPP-1a1a1a?style=for-the-badge&logo=xampp&logoColor=FFD400" alt="XAMPP">
+  <img src="https://img.shields.io/badge/HTML-555?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-555?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/JavaScript-555?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/PHP-555?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/MySQL-555?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Python-555?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Git-555?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/XAMPP-555?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP">
 </p>
 
-## ESTADÍSTICAS
-
-<!-- NOTA: al crear este perfil, github-readme-stats devolvia 503 y github-readme-activity-graph 402.
-     Alternativas activas usadas: github-profile-summary-cards (tema gotham), ghchart y streak-stats.
-     Si los servicios oficiales se recuperan, reemplaza estas URLs por:
-     https://github-readme-stats.vercel.app/api?username=Noroberrt3774&bg_color=0a0a0a&title_color=FFD400&text_color=cfcfcf&icon_color=1E90FF&border_color=FFD400
-     https://github-readme-stats.vercel.app/api/top-langs/?username=Noroberrt3774&bg_color=0a0a0a&title_color=FFD400&text_color=cfcfcf&border_color=FFD400
-     https://github-readme-activity-graph.vercel.app/graph?username=Noroberrt3774&bg_color=0a0a0a&color=FFD400&line=FFD400&point=1E90FF&area=true -->
+## Estadísticas
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Noroberrt3774&theme=gotham" alt="Estadísticas de Noroberrt3774">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Noroberrt3774&theme=default" alt="Estadísticas de Noroberrt3774">
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Noroberrt3774&theme=gotham" alt="Lenguajes más usados">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Noroberrt3774&theme=default" alt="Lenguajes más usados">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Noroberrt3774&background=0a0a0a&ring=FFD400&fire=FFD400&currStreakLabel=FFD400&sideLabels=cfcfcf&dates=cfcfcf&currStreakNum=cfcfcf&sideNums=cfcfcf&border=FFD400" alt="Racha de contribuciones">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Noroberrt3774&theme=default" alt="Racha de contribuciones">
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/FFD400/Noroberrt3774" alt="Contribuciones en Gotham" width="100%">
+  <img src="https://ghchart.rshah.org/555555/Noroberrt3774" alt="Contribuciones" width="100%">
 </p>
 
-## MISIONES ACTIVAS
+## Proyectos
 
-<!-- EDITAR: agrega, quita o reordena misiones. Estados sugeridos: ACTIVA, COMPLETADA, CLASIFICADA. -->
+<!-- EDITAR: agrega, quita o reordena proyectos. Estados sugeridos: En desarrollo, Completado, Privado. -->
 
-| MISIÓN | ESTADO | TECNOLOGÍAS | ENLACE |
+| PROYECTO | ESTADO | TECNOLOGÍAS | ENLACE |
 | :--- | :---: | :--- | :---: |
-| **Red Hídrica Colima** | `ACTIVA` | PHP · MySQL · XAMPP | [EXPEDIENTE](https://github.com/Noroberrt3774/red-hidrica-colima) |
-| **Elementos de Circuito** | `ACTIVA` | HTML · CSS · JavaScript | [EXPEDIENTE](https://github.com/Noroberrt3774/Elementos-de-Circuito) |
-| **Reto AJAX · Filtro de Usuarios** | `ACTIVA` | HTML · AJAX · Tailwind | [EXPEDIENTE](https://github.com/Noroberrt3774/Reto-AJAX-Filtro-Usuarios) |
-| **Base de Datos · Diagnósticos** | `ACTIVA` | JavaScript · HTML | [EXPEDIENTE](https://github.com/Noroberrt3774/BaseDeDatos) |
-| **Tienda Departamental Blazor** | `COMPLETADA` | Blazor · .NET · HTML | [EXPEDIENTE](https://github.com/Noroberrt3774/SegundaParcial-3C-TiendaDepartamental-Blazor) |
-| **Portafolio Personal** | `ACTIVA` | HTML · CSS · JavaScript | [EXPEDIENTE](https://github.com/Noroberrt3774/Noroberrt3774.github.io) |
+| **Red Hídrica Colima** | `En desarrollo` | PHP · MySQL · XAMPP | [Ver repositorio](https://github.com/Noroberrt3774/red-hidrica-colima) |
+| **Elementos de Circuito** | `En desarrollo` | HTML · CSS · JavaScript | [Ver repositorio](https://github.com/Noroberrt3774/Elementos-de-Circuito) |
+| **Reto AJAX · Filtro de Usuarios** | `En desarrollo` | HTML · AJAX · Tailwind | [Ver repositorio](https://github.com/Noroberrt3774/Reto-AJAX-Filtro-Usuarios) |
+| **Base de Datos · Diagnósticos** | `En desarrollo` | JavaScript · HTML | [Ver repositorio](https://github.com/Noroberrt3774/BaseDeDatos) |
+| **Tienda Departamental Blazor** | `Completado` | Blazor · .NET · HTML | [Ver repositorio](https://github.com/Noroberrt3774/SegundaParcial-3C-TiendaDepartamental-Blazor) |
+| **Portafolio Personal** | `En desarrollo` | HTML · CSS · JavaScript | [Ver repositorio](https://github.com/Noroberrt3774/Noroberrt3774.github.io) |
 
-<!-- Cards de repos (github-readme-stats pin): descomentar cuando el servicio oficial vuelva.
-<p align="center">
-  <a href="https://github.com/Noroberrt3774/red-hidrica-colima"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Noroberrt3774&repo=red-hidrica-colima&bg_color=0a0a0a&title_color=FFD400&text_color=cfcfcf&icon_color=1E90FF&border_color=FFD400" alt="Red Hídrica Colima"></a>
-  <a href="https://github.com/Noroberrt3774/Elementos-de-Circuito"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Noroberrt3774&repo=Elementos-de-Circuito&bg_color=0a0a0a&title_color=FFD400&text_color=cfcfcf&icon_color=1E90FF&border_color=FFD400" alt="Elementos de Circuito"></a>
-  <a href="https://github.com/Noroberrt3774/Reto-AJAX-Filtro-Usuarios"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Noroberrt3774&repo=Reto-AJAX-Filtro-Usuarios&bg_color=0a0a0a&title_color=FFD400&text_color=cfcfcf&icon_color=1E90FF&border_color=FFD400" alt="Reto AJAX"></a>
-</p>
--->
-
-## ENCIENDE LA BAT-SEÑAL
+## Contacto
 
 <!-- EDITAR: cambia el correo o el enlace del portafolio si lo necesitas. -->
 <!-- LinkedIn omitido a peticion; agrega un badge cuando tengas cuenta. -->
 
 <p align="center">
-  <a href="mailto:robertoggm82@gmail.com"><img src="https://img.shields.io/badge/Correo-1a1a1a?style=for-the-badge&logo=gmail&logoColor=FFD400" alt="Correo"></a>
-  <a href="https://noroberrt3774.github.io/"><img src="https://img.shields.io/badge/Portafolio-1a1a1a?style=for-the-badge&logo=githubpages&logoColor=FFD400" alt="Portafolio"></a>
-  <a href="https://github.com/Noroberrt3774"><img src="https://img.shields.io/badge/GitHub-1a1a1a?style=for-the-badge&logo=github&logoColor=FFD400" alt="GitHub"></a>
+  <a href="mailto:robertoggm82@gmail.com"><img src="https://img.shields.io/badge/Correo-555?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"></a>
+  <a href="https://noroberrt3774.github.io/"><img src="https://img.shields.io/badge/Portafolio-555?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portafolio"></a>
+  <a href="https://github.com/Noroberrt3774"><img src="https://img.shields.io/badge/GitHub-555?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
-<p align="center"><em>¿Tienes un caso para Gotham? La Bat-señal está encendida.</em></p>
+<p align="center"><em>¿Tienes un proyecto o una propuesta? Escríbeme.</em></p>
 
-<p align="center">
-  <img src="assets/divider.svg" alt="Divisor Arkham" width="100%">
-</p>
+---
 
-<p align="center"><em>I am vengeance. I am the night. I am... un dev.</em></p>
+<p align="center"><em>Siempre aprendiendo y construyendo nuevas soluciones.</em></p>
 
-<p align="center"><sub>GOTHAM DEV · Arkham Protocol · Colima, México</sub></p>
+<p align="center"><sub>Roberto Medina (@Noroberrt3774) · Colima, México</sub></p>
