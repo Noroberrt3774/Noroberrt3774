@@ -8,9 +8,6 @@
 
 <!-- EDITAR: presenta brevemente tu perfil, intereses y objetivos. -->
 
-## Sobre mí
-
-Soy Roberto Medina, estudiante de la Facultad de Telemática de la Universidad de Colima, con base en Colima, México. Me interesa el desarrollo web y las bases de datos, y disfruto construir proyectos prácticos para seguir aprendiendo.
 
 ## Tecnologías
 
