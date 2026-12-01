@@ -15,7 +15,7 @@
 
 ```text
 [ ARKHAM ASYLUM // REGISTRO DE INTERNO ]
-> NOMBRE           : [ TU NOMBRE ]
+> NOMBRE           : [ Roberto Medina]
 > ALIAS            : Noroberrt3774
 > ESPECIALIDAD     : Desarrollo Web · Estudiante de Telemática (UdeC)
 > ESTADO           : ACTIVO — En entrenamiento
