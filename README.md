@@ -2,10 +2,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24292f,100:555555&height=180&section=header&text=Hola,%20soy%20Roberto%20Medina&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20%7C%20Estudiante%20de%20Telem%C3%A1tica&descAlignY=58&descSize=18" alt="Hola, soy Roberto Medina - Desarrollador | Estudiante de Telemática">
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=808080&center=true&vCenter=true&width=720&height=60&lines=Desarrollador+%7C+Estudiante+de+Telem%C3%A1tica%3BApasionado+por+el+desarrollo+web%3BConstruyendo+soluciones+con+c%C3%B3digo+limpio" alt="Desarrollador | Estudiante de Telemática | Apasionado por el desarrollo web | Construyendo soluciones con código limpio">
-</p>
-
 ## Tecnologías
 
 <p align="center">
