@@ -53,21 +53,6 @@
 | **Tienda Departamental Blazor** | `Completado` | Blazor · .NET · HTML | [Ver repositorio](https://github.com/Noroberrt3774/SegundaParcial-3C-TiendaDepartamental-Blazor) |
 | **Portafolio Personal** | `En desarrollo` | HTML · CSS · JavaScript | [Ver repositorio](https://github.com/Noroberrt3774/Noroberrt3774.github.io) |
 
-## Contacto
 
-<!-- EDITAR: cambia el correo o el enlace del portafolio si lo necesitas. -->
-<!-- LinkedIn omitido a peticion; agrega un badge cuando tengas cuenta. -->
-
-<p align="center">
-  <a href="mailto:robertoggm82@gmail.com"><img src="https://img.shields.io/badge/Correo-555?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"></a>
-  <a href="https://noroberrt3774.github.io/"><img src="https://img.shields.io/badge/Portafolio-555?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portafolio"></a>
-  <a href="https://github.com/Noroberrt3774"><img src="https://img.shields.io/badge/GitHub-555?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-</p>
-
-<p align="center"><em>¿Tienes un proyecto o una propuesta? Escríbeme.</em></p>
-
----
-
-<p align="center"><em>Siempre aprendiendo y construyendo nuevas soluciones.</em></p>
 
 <p align="center"><sub>Roberto Medina (@Noroberrt3774) · Colima, México</sub></p>
