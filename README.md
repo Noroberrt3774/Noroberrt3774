@@ -6,9 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=808080&center=true&vCenter=true&width=720&height=60&lines=Desarrollador+%7C+Estudiante+de+Telem%C3%A1tica%3BApasionado+por+el+desarrollo+web%3BConstruyendo+soluciones+con+c%C3%B3digo+limpio" alt="Desarrollador | Estudiante de Telemática | Apasionado por el desarrollo web | Construyendo soluciones con código limpio">
 </p>
 
-<!-- EDITAR: presenta brevemente tu perfil, intereses y objetivos. -->
-
-
 ## Tecnologías
 
 <p align="center">
@@ -25,19 +22,15 @@
 ## Estadísticas
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Noroberrt3774&theme=default" alt="Estadísticas de Noroberrt3774">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Noroberrt3774&theme=github_dark" alt="Estadísticas de Noroberrt3774">
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Noroberrt3774&theme=default" alt="Lenguajes más usados">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Noroberrt3774&theme=github_dark" alt="Lenguajes más usados">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Noroberrt3774&theme=default" alt="Racha de contribuciones">
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/555555/Noroberrt3774" alt="Contribuciones" width="100%">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Noroberrt3774&theme=github-dark" alt="Racha de contribuciones">
 </p>
 
 ## Proyectos
@@ -52,7 +45,5 @@
 | **Base de Datos · Diagnósticos** | `En desarrollo` | JavaScript · HTML | [Ver repositorio](https://github.com/Noroberrt3774/BaseDeDatos) |
 | **Tienda Departamental Blazor** | `Completado` | Blazor · .NET · HTML | [Ver repositorio](https://github.com/Noroberrt3774/SegundaParcial-3C-TiendaDepartamental-Blazor) |
 | **Portafolio Personal** | `En desarrollo` | HTML · CSS · JavaScript | [Ver repositorio](https://github.com/Noroberrt3774/Noroberrt3774.github.io) |
-
-
 
 <p align="center"><sub>Roberto Medina (@Noroberrt3774) · Colima, México</sub></p>
